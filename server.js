@@ -1,15 +1,21 @@
 const express = require("express");
 const cors = require("cors");
-require("dotenv").config();
-require("./db/conn");
+const dotenv = require("dotenv");
+const path = require("path");
+
+// Automatically pick the right .env file based on NODE_ENV
+const envFile = process.env.NODE_ENV === "production" ? ".env.production" : ".env.local";
+dotenv.config({ path: envFile });
+
+require("./db/conn").catch((error) => console.log(error));
+
 const userRouter = require("./routes/userRoutes");
 const doctorRouter = require("./routes/doctorRoutes");
 const appointRouter = require("./routes/appointRoutes");
-const path = require("path");
 const notificationRouter = require("./routes/notificationRouter");
 
 const app = express();
-const port = process.env.PORT || 5000;
+const port = process.env.PORT || 8080;
 
 app.use(cors());
 app.use(express.json());
@@ -17,10 +23,13 @@ app.use("/api/user", userRouter);
 app.use("/api/doctor", doctorRouter);
 app.use("/api/appointment", appointRouter);
 app.use("/api/notification", notificationRouter);
-app.use(express.static(path.join(__dirname, "./client/build")));
 
+// Serve frontend
+app.use(express.static(path.join(__dirname, "./client/build")));
 app.get("*", (req, res) => {
   res.sendFile(path.join(__dirname, "./client/build/index.html"));
 });
 
-app.listen(port, () => {});
+app.listen(port, () => {
+  console.log(`Server running on port ${port}`);
+});

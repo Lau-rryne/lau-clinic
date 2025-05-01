@@ -38,7 +38,14 @@ function Register() {
         body: data,
       })
         .then((res) => res.json())
-        .then((data) => setFile(data.url.toString()));
+        .then((data) => {
+          console.log(data); 
+          if (data.url) {
+            setFile(data.url.toString());
+          } else {
+            toast.error("Image upload failed. Please try again.");
+          }
+        })
       setLoading(false);
     } else {
       setLoading(false);
