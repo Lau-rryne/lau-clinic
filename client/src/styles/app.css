@@ -1,12 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;700;900;1000&family=Poppins:wght@300;500;700;900&family=Quicksand:wght@400;500;600;700&family=Roboto+Condensed:wght@300;400;700&family=Roboto:wght@400;500;700;900&family=Ubuntu:wght@400;500;700&display=swap");
 
 :root {
-  --light-blue: #e9f1fa;
-  --dark-blue: #00abe4;
-  --darker-blue: #0077ff;
+  --light-blue: #ffffff;
+  --dark-blue: #c4198b; /* Magenta from Riara University */
+  --darker-blue: #a01574; /* Darker magenta for hover states */
+  --violet-hover: #5e1173; /* Violet for button hover states */
   --white: #fff;
-  --bold-text-color: #1e375a;
-  --light-text-color: rgba(30, 55, 90, 0.7);
+  --bold-text-color: #c4198b; /* Magenta for headings */
+  --light-text-color: rgba(196, 25, 139, 0.7); /* Lighter magenta for paragraphs */
+  --accent-gold: #f0c75e; /* Gold accent color from the yellow headscarf */
   --font-family: "Poppins", sans-serif;
 }
 
@@ -83,7 +85,7 @@ p {
 }
 
 .btn:hover {
-  background-color: var(--darker-blue);
+  background-color: var(--violet-hover);
 }
 
 .disabled {
@@ -141,3 +143,6 @@ p {
     font-size: 60%;
   }
 }
+
+
+

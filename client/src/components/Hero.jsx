@@ -11,9 +11,10 @@ const Hero = () => {
           Our Responsibility
         </h1>
         <p>
-          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quibusdam
-          tenetur doloremque molestias repellat minus asperiores in aperiam
-          dolor, quaerat praesentium.
+          
+
+Welcome to Riara University Clinic Booking System—your seamless gateway to efficient and hassle-free healthcare appointments. Whether you need a routine check-up, specialized care, or urgent medical attention, our system allows students, faculty, and staff to book consultations with university healthcare professionals quickly and securely. Stay informed about available services, manage appointments effortlessly, and prioritize your well-being with our intuitive platform.
+
         </p>
       </div>
       <div className="hero-img">

@@ -4,14 +4,12 @@ header {
   justify-content: space-between;
   gap: 2rem;
   align-items: center;
-  /* padding: 10px 10%; */
-  /* height: 72px; */
   position: sticky;
   top: 0%;
   left: 0%;
-  background-color: var(--light-blue);
+  background-color: #a01574; /* Darker magenta for navbar */
   z-index: 2;
-  box-shadow: 0 0 20px 0 rgba(144, 174, 205, 0.339);
+  box-shadow: 0 0 20px 0 rgba(196, 25, 139, 0.339);
   transition: all 0.2 linear;
 }
 
@@ -25,7 +23,11 @@ nav {
 
 .nav-logo a,
 .nav-links a {
-  color: var(--bold-text-color);
+  color: var(--white); /* Change text color to white for better contrast */
+}
+
+.nav-links a:hover {
+  color: #f0c75e; /* Gold accent on hover for better visibility */
 }
 
 .nav-links {
@@ -88,3 +90,6 @@ nav {
     right: 7%;
   }
 }
+
+
+

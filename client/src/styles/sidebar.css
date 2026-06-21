@@ -3,8 +3,8 @@
 .sidebar-section {
   background: linear-gradient(
     0deg,
-    rgba(0, 119, 255, 1) 0%,
-    rgba(64, 164, 255, 1) 100%
+    rgba(160, 21, 116, 1) 0%,
+    rgba(196, 25, 139, 1) 100%
   );
   width: 18vw;
   height: 100vh;
@@ -76,3 +76,5 @@
     width: 45vw;
   }
 }
+
+

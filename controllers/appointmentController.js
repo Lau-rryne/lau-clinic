@@ -1,7 +1,7 @@
 const Appointment = require("../models/appointmentModel");
 const Notification = require("../models/notificationModel");
 const User = require("../models/userModel");
-
+//sends a list of all appointments to clients
 const getallappointments = async (req, res) => {
   try {
     const keyword = req.query.search
@@ -18,7 +18,7 @@ const getallappointments = async (req, res) => {
     res.status(500).send("Unable to get apponintments");
   }
 };
-
+//creates new 
 const bookappointment = async (req, res) => {
   try {
     const appointment = await Appointment({

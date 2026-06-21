@@ -8,7 +8,7 @@ const envFile = process.env.NODE_ENV === "production" ? ".env.production" : ".en
 dotenv.config({ path: envFile });
 
 require("./db/conn").catch((error) => console.log(error));
-
+//load route modules
 const userRouter = require("./routes/userRoutes");
 const doctorRouter = require("./routes/doctorRoutes");
 const appointRouter = require("./routes/appointRoutes");
@@ -16,7 +16,7 @@ const notificationRouter = require("./routes/notificationRouter");
 
 const app = express();
 const port = process.env.PORT || 8080;
-
+// Register API Routes
 app.use(cors());
 app.use(express.json());
 app.use("/api/user", userRouter);

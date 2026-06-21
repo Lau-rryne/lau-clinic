@@ -15,13 +15,8 @@ const AboutUs = () => {
           </div>
           <div className="hero-content">
             <p>
-              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
-              Quibusdam tenetur doloremque molestias repellat minus asperiores
-              in aperiam dolor, quaerat praesentium. Lorem ipsum dolor sit amet
-              consectetur adipisicing elit. Voluptatibus, repudiandae! Lorem
-              ipsum dolor sit amet consectetur adipisicing elit. Provident
-              quibusdam doloremque ex? Officia atque ab dolore? Tempore totam
-              non ea!
+              Riara-Clinic makes healthcare easy by connecting patients with doctors for quick appointment scheduling. We provide a smooth and secure experience for both patients and medical professionals. Our goal is to make healthcare accessible, reliable, and hassle-free. Your health is our priority. 
+
             </p>
           </div>
         </div>
